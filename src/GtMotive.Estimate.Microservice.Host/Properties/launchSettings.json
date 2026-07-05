@@ -1,0 +1,12 @@
+{
+  "profiles": {
+    "GtMotive.Estimate.Microservice.Host": {
+      "commandName": "Project",
+      "launchBrowser": true,
+      "environmentVariables": {
+        "ASPNETCORE_ENVIRONMENT": "Development"
+      },
+      "applicationUrl": "https://localhost:6094;http://localhost:6095"
+    }
+  }
+}
